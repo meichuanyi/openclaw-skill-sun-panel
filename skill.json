@@ -1,0 +1,23 @@
+{
+  "name": "sun-panel",
+  "version": "1.0.0",
+  "description": "Sun-Panel 导航面板操作技能，支持添加网站、管理分组、智能图标推荐",
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "keywords": [
+    "sun-panel",
+    "navigation",
+    "dashboard",
+    "bookmark",
+    "shortcut",
+    "icon",
+    "ai-agent",
+    "openclaw"
+  ],
+  "category": "tools",
+  "homepage": "https://github.com/openclaw/openclaw-skill-sun-panel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/openclaw-skill-sun-panel"
+  }
+}
